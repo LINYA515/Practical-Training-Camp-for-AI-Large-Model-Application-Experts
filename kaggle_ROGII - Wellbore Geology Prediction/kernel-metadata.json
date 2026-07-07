@@ -1,0 +1,14 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/rogii-sp45-fleongg-improved-v8",
+  "title": "ROGII SP45 Fleongg Improved v8",
+  "code_file": "rogii_improved_v8.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["fleongg/rogii-claude-models-pub"],
+  "competition_sources": ["rogii-wellbore-geology-prediction"],
+  "kernel_sources": []
+}

@@ -1,0 +1,107 @@
+CCKS2026-任务六：大模型生成文本检测及溯源 赛题完整文档
+一、赛事基本信息
+赛事名称：CCKS2026-任务六：大模型生成文本检测及溯源
+赛事标签：安全、大语言模型、自然语言处理
+所属专题赛：2026 CCKS系列赛
+主办方：中国中文信息学会、中国科学院信息工程研究所
+二、任务描述
+“大模型生成文本检测及溯源”联合评测任务将文本检测与来源分析结合，采用统一框架，对参赛系统进行综合评测。给定一段文本，系统需先判断其属于以下三类之一：
+1. 纯人类撰写
+2. 纯机器生成
+3. 人机协作产生
+若判定为“纯机器生成”，需进一步识别其生成来源所属的模型家族。
+三、数据集说明
+本次评测数据包括训练集、测试集A、测试集B，均为jsonl格式，每行一个json对象。
+3.1 数据规模
+数据集
+文件名
+纯人类撰写
+纯机器生成
+人机协作产生
+发布时间
+训练集
+train.jsonl
+32000
+32000
+34800
+5月1日
+测试集A
+test_a.jsonl
+4000
+4000
+4350
+5月1日
+测试集B
+test_b.jsonl
+4000
+4000
+4350
+7月3日
+• 训练集：纯机器生成包含8个模型家族，每个家族4000条样本。
+• 测试集A：与训练集分布一致。
+• 测试集B：引入更多新语料、更多样数据，考察泛化性。
+• 所有测试集标签与取值不超出训练集范围。
+四、语料简介
+• 纯人类撰写文本：来自真实人类评论、写作、新闻等。
+• 纯机器生成文本：来自8个国内外主流大模型家族。
+• 人机协作文本：人类与大模型通过多种方式协作生成。
+五、标签与字段定义
+5.1 三分类标签（label）
+0：纯人类撰写
+1：纯机器生成
+2：人机协作产生
+5.2 模型家族（family）
+0：OpenAI家族（GPT系列）
+1：Alibaba家族（Qwen系列）
+2：DeepSeek家族（DeepSeek系列）
+3：ByteDance家族（Doubao系列）
+4：Moonshot家族（Kimi系列）
+5：Google家族（Gemini系列）
+6：Anthropic家族（Claude系列）
+7：xAI家族（Grok系列）
+5.3 人机协作模式（method）
+• machine-modify-human：机器润色/重述人类文本
+• machine-continue-human（long prefix / short prefix）：机器续写人类文本（长前缀/短前缀）
+• human-mix-machine：人类文本与机器文本混合
+六、数据格式
+6.1 训练集格式
+每行一个json对象，包含：id、text、label、model（仅label=1）、family（仅label=1）、method（仅label=2）
+示例：
+{"id": 1,"text":"这是一段机器文本...","label":1,"model":"qwen3_max","family":1}
+{"id":2,"text":"这里是一段机器文本...","label":1,"model":"gpt_5","family":0}
+{"id":3,"text":"这里是一段人类文本...","label":0}
+{"id":4,"text":"这是一段协作文本...","label":2,"method":"machine-modify-human"}
+6.2 测试集格式
+每行一个json对象，仅包含：id、text
+示例：
+{"id":1,"text":"这里是一段待测文本..."}
+七、评价指标
+最终得分公式：FinalScore = 0.8 × F1_detect + 0.2 × F1_source
+• F1_detect：文本检测三分类 Macro-F1
+• F1_source：模型溯源八分类 Macro-F1
+八、附录：评价指标详细计算公式
+8.1 文本检测评测
+标签集合：Y_detect = {0,1,2}
+对每个类别 c：
+P_c = TP_c / (TP_c + FP_c)
+R_c = TP_c / (TP_c + FN_c)
+F1_c = 2×P_c×R_c / (P_c + R_c)
+文本检测 Macro-F1：F1_detect = (F1_0 + F1_1 + F1_2) / 3
+8.2 文本溯源评测
+仅针对真实标签为纯机器生成（label=1）的样本。
+模型家族标签集合：Y_source = {0,1,2,3,4,5,6,7}
+对每个家族 s：
+P_s = TP_s / (TP_s + FP_s)
+R_s = TP_s / (TP_s + FN_s)
+F1_s = 2×P_s×R_s / (P_s + R_s)
+溯源 Macro-F1：F1_source = (F1_0+F1_1+F1_2+F1_3+F1_4+F1_5+F1_6+F1_7) / 8
+九、结果提交规则
+9.1 提交文件
+文件名：submit.jsonl
+每行包含：id、label（0/1/2）、family（0~7 或 -1）
+• label=0/2 → family=-1
+• label=1 → 0~7（模型家族编号）
+示例：
+{"id":1,"label":2,"family":-1}
+{"id":2,"label":1,"family":1}
+{"id":3,"label":0,"family":-1}

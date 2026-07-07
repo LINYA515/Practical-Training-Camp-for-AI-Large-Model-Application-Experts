@@ -1,0 +1,52 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Virtual Environment =====
+.venv/
+venv/
+env/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== Tool System Files =====
+.reasonix/
+.codegraph/
+.deepseek/
+
+# ===== Data Files (large, not part of source code) =====
+*.csv
+*.jsonl
+
+# ===== Model Weights =====
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.pickle
+*.pkl
+
+# ===== API Credentials =====
+kaggle.json
+
+# ===== Logs =====
+*.log
+!kaggle_House Prices - Advanced Regression Techniques/**/*.py
+!阿里天池_AI大模型赛_大模型生成文本检测及溯源/**/*.py
+
+# ===== OS Generated =====
+Thumbs.db
+.DS_Store
+.env
+.env.*
+anaconda_projects/

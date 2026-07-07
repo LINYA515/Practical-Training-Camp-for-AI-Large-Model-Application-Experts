@@ -1,0 +1,1 @@
+import pandas as pd\n\n# 读取 CSV 文件\ntest_df = pd.read_csv('used_car_testB_20200421.csv')\ntrain_df = pd.read_csv('used_car_train_20200313.csv')\n\nprint(\"=== used_car_testB_20200421.csv 的前5行 ===\")\nprint(test_df.head().to_string())\nprint(\"\\n=== used_car_train_20200313.csv 的前5行 ===\")\nprint(train_df.head().to_string())

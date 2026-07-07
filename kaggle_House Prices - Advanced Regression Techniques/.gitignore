@@ -1,0 +1,29 @@
+# Data files (too large)
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+submission_gpu.csv
+
+# API credentials
+kaggle.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Conda env
+.venv/
+
+# Reasonix internal
+.codegraph/
+.reasonix/
+reasonix.toml
