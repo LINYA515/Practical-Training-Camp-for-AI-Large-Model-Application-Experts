@@ -1,0 +1,5 @@
+# Framework revision linked by the official competition page.
+casevo @ git+https://github.com/rgCASS/casevo.git@d3b8d1f81fe0b3d41ff80908351bd5ebd6809155
+mesa==2.4.0
+networkx==3.6.1
+chromadb==1.5.9

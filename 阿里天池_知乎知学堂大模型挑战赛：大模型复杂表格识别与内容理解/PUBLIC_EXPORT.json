@@ -1,0 +1,182 @@
+{
+  "files": [
+    {
+      "path": "solution/.env.example",
+      "sha256": "034dcc77810f54f7c4470558382ffd7a3f85c511e3d134f6788ff81746747c1d"
+    },
+    {
+      "path": "solution/.gitattributes",
+      "sha256": "1df84947e0d933c53fe759123bcf4074fcb674edacd7d3d6de0958311c1e7d4b"
+    },
+    {
+      "path": "solution/.gitignore",
+      "sha256": "762d8acedcb950c622f2ee811e9184bae2871ba59925d4b56dfaaabcde44eca7"
+    },
+    {
+      "path": "starnet-532511/.gitignore",
+      "sha256": "a40bd3ad7bc138a5f24f261f361ce4c1ee4541d0ccdf69d494edc621cfe8a267"
+    },
+    {
+      "path": "starnet-532511/build_submission.py",
+      "sha256": "4d11833e0aa061fcaabdbd104be506f2df12e5c98894ded0499e5b39d29d92b0"
+    },
+    {
+      "path": "starnet-532511/compare_confidence_versions.py",
+      "sha256": "3f4f6d293fe56401371457a8e66710f304ae0796b8eb216a0875dcc56330215d"
+    },
+    {
+      "path": "starnet-532511/compare_exploration.py",
+      "sha256": "4953c025975298925622cacc139a1803dc0e388921e11d8d8bead30308356ac2"
+    },
+    {
+      "path": "starnet-532511/compare_joint_versions.py",
+      "sha256": "8dc5d636fd0a6f60b5e4d152a73a1a27e349ddb00c37499fdc7a4e3746849873"
+    },
+    {
+      "path": "starnet-532511/compare_pair_versions.py",
+      "sha256": "ab0a751ba0f9ead78e0bd79e47e51a2245e1a22e22cffa4a40ce9475cb66b22e"
+    },
+    {
+      "path": "starnet-532511/config.json",
+      "sha256": "c68af4d979328e73b2051e3e03cf299498748052094bf871cd57e4ef17eece98"
+    },
+    {
+      "path": "starnet-532511/local_eval.py",
+      "sha256": "929fff70147f0d176c65a15d6314b8a16d4f3f3bd92d5de2f38f2a591d704cc5"
+    },
+    {
+      "path": "starnet-532511/planner.py",
+      "sha256": "1ba08d25fd9d9b757305091a8d19b86e12fdcf81e8680ecbc1278e67867673c1"
+    },
+    {
+      "path": "starnet-532511/prompt/commander.txt",
+      "sha256": "61ff1530a33041a8634a03635a2ab22d47f0d8ffb77ff0164680f7ade70426eb"
+    },
+    {
+      "path": "starnet-532511/prompt/reflect.txt",
+      "sha256": "8b2ce2af1123f29a8ebf883d79814a1850502c771e54184037a6a56221331cb1"
+    },
+    {
+      "path": "starnet-532511/requirements.txt",
+      "sha256": "8067563730715e64d6e2180905593baa7b69904fcc3b5bb6958729ea3dfde8b9"
+    },
+    {
+      "path": "starnet-532511/run_sandbox.py",
+      "sha256": "f5258025d7b2b72d8c91a0d950f19a284bbd1969c8ee5af4a731a437e3dcaa7c"
+    },
+    {
+      "path": "starnet-532511/starnet_model.py",
+      "sha256": "fe0c589884a4ca4eb0c00c151455942fbcc77c9ca429106b32729a3626696f31"
+    },
+    {
+      "path": "starnet-532511/tests/test_model.py",
+      "sha256": "6af7924627162a7f3d82912ecade5289941537625ff1008ff1980d0a0b95c60b"
+    },
+    {
+      "path": "starnet-532511/tests/test_planner.py",
+      "sha256": "c3c25061d89eafd5dff32bd4bb18f0d3c222d25e0e4991d184f6fac27d7e8d5f"
+    },
+    {
+      "path": "solution/config/default.json",
+      "sha256": "426d80dfa8def2a259b84b3acf8d73d0c00e39f68522f1ae06f1d76c97f21ec4"
+    },
+    {
+      "path": "solution/requirements.txt",
+      "sha256": "4fabbff1603c2e81d45da9a147804e1872efac2af647d4c6e19f97874e8a2dbb"
+    },
+    {
+      "path": "solution/scripts/bootstrap.sh",
+      "sha256": "fa9de236184b023af3be2a51a78acf89515e9ce5eea04fd23168d4586473eb9f"
+    },
+    {
+      "path": "solution/scripts/ecs_lifecycle.py",
+      "sha256": "3f9b4bed6f22be7d1070bf70385473f72f1031cb6b0d0a27f432839afcf165f6"
+    },
+    {
+      "path": "solution/scripts/export_gpt.mjs",
+      "sha256": "a21ef05f9c720f64dc0937b7e1aaa653663462092919aa6f1e399443ec3ed13e"
+    },
+    {
+      "path": "solution/scripts/gpt_direct.py",
+      "sha256": "8bd24d107d5df902487b9937677c704965e6a7d73b65fec5962d487ec9557bdd"
+    },
+    {
+      "path": "solution/scripts/sync_gitee.py",
+      "sha256": "2dc5d561eca5136bcbb2fe008116aa8d8f9492dc2e5812b7a646b35be1f67726"
+    },
+    {
+      "path": "solution/table_solver/__init__.py",
+      "sha256": "6de508b2dd7d37615d83ac800c2f3faa5ddee88f4d4c73b70787a9a46284a4f6"
+    },
+    {
+      "path": "solution/table_solver/__main__.py",
+      "sha256": "df5f95bb73c138a77ca790e1bd46b78b1566b13d64c7860f6f20acb6ded8e5da"
+    },
+    {
+      "path": "solution/table_solver/answers.py",
+      "sha256": "d4aef93be14c957ec0fe03d1a5f4af7fc906fc6d08da0526cdd3df5834fa9f3d"
+    },
+    {
+      "path": "solution/table_solver/budget.py",
+      "sha256": "dddad606c37c85285d98a5d59f8c216e83c662f17ad6d1377114635562ff70a4"
+    },
+    {
+      "path": "solution/table_solver/data.py",
+      "sha256": "f99abfe462fad8faedd5b04e39c52ace91a3704acc79fc85235172b933bd0087"
+    },
+    {
+      "path": "solution/table_solver/media.py",
+      "sha256": "f6ccb4432878e9590d7c2c4f0b175feec2ea8ef8d9476c39891249efc7050f5f"
+    },
+    {
+      "path": "solution/table_solver/pipeline.py",
+      "sha256": "bee5486e6417964caa7a6d50c5ac0ec6e283a95ab6fd3a84576e41db50b0e2f2"
+    },
+    {
+      "path": "solution/table_solver/provider.py",
+      "sha256": "1a9a31e7352cf2bb5166cfd862b9d2667c756416f2918d7f540ff7ee251be41f"
+    },
+    {
+      "path": "solution/table_solver/runtime.py",
+      "sha256": "4a38d2b5133c37c51b4a80abdc069cf4952a95fe54ffb689ae1620d14924005e"
+    },
+    {
+      "path": "solution/tests/test_budget_resume.py",
+      "sha256": "1fcafd2f8e6be785bdb720c3d3bd736988567dda8746f71d5106c930c1b5ef30"
+    },
+    {
+      "path": "solution/tests/test_data_answers.py",
+      "sha256": "e9df5d73ed121cda7c62b0da885ff8f9a2b4a774471d3a4acedc9be240e49edd"
+    },
+    {
+      "path": "solution/tests/test_ops.py",
+      "sha256": "f1ed26881b70ea728376ca92f226f8b1e4f3ad521193f287169d4007d0fd3f63"
+    },
+    {
+      "path": "solution/tests/test_pipeline_integration.py",
+      "sha256": "5a555ed37e48fbfbb9b2b869c64aac278d97ead02da9d01e5726e919553f00d7"
+    },
+    {
+      "path": "solution/tests/test_pipeline_review.py",
+      "sha256": "3db735878227ec1b1598c38658304c6d41f5eddcb3e51cabd7d923f60b2d0b52"
+    },
+    {
+      "path": "solution/tests/test_provider_budget.py",
+      "sha256": "448a276b01744a48a2649ea34b79931cdec7ada571c6a3cab0880d43da4febe9"
+    }
+  ],
+  "redactions": [
+    "solution/config/default.json: cloud workspace URL replaced with placeholder",
+    "solution/scripts/sync_gitee.py: private repository account/path replaced with placeholders",
+    "solution/tests/test_ops.py: matching mock repository name replaced with placeholder"
+  ],
+  "excluded": [
+    "original datasets",
+    "answers",
+    "experiment outputs",
+    "submission archives",
+    "private status documents",
+    "Git history",
+    "local environments and caches"
+  ]
+}

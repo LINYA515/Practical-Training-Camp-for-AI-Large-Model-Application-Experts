@@ -1,0 +1,20 @@
+{
+  "base_url": "https://ws-YOUR_WORKSPACE_ID.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "primary_model": "qwen3.8-max",
+  "review_model": "qwen3.7-plus-2026-05-26",
+  "batch_size": 8,
+  "concurrency": 2,
+  "pdf_dpi": 200,
+  "max_pixels": 16777216,
+  "max_completion_tokens": 8192,
+  "thinking_budget": 4096,
+  "input_token_cap": 131072,
+  "total_limit": 300,
+  "model_limit": 240,
+  "phase_limits": {
+    "primary": 150,
+    "review": 90
+  },
+  "infra_reserve": 30,
+  "safety_reserve": 30
+}
